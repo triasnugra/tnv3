@@ -144,5 +144,62 @@
     "pemicu": "wolf"
    }
   ]
+ },
+ {
+  "d": "2026-11-29",
+  "mesin": "3.0",
+  "dipindai": 58,
+  "kandidat": 1,
+  "dicatat": 1,
+  "live": 1,
+  "shadow": 0,
+  "ditolak": {
+   "data-tidak-valid": 2,
+   "tanpa-pemicu": 35,
+   "usang-umur": 10,
+   "usang-sl-tertembus": 1,
+   "usang-sudah-berjalan": 2,
+   "melawan-btc": 15,
+   "jauh-dari-entry": 11,
+   "likuiditas-rendah": 17,
+   "sl-lebar": 4,
+   "ruang-target-sempit": 3,
+   "usang-tp-tercapai": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": -1.79,
+   "ret7d": -1.4,
+   "px": 59373.34
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "live",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   }
+  },
+  "detail": [
+   {
+    "s": "ETH",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 71,
+    "grade": "B",
+    "umur": 2,
+    "pemicu": "wolf"
+   }
+  ]
  }
 ]
