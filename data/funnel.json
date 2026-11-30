@@ -201,5 +201,52 @@
     "pemicu": "wolf"
    }
   ]
+ },
+ {
+  "d": "2026-11-30",
+  "mesin": "3.0",
+  "dipindai": 56,
+  "kandidat": 0,
+  "dicatat": 0,
+  "live": 0,
+  "shadow": 0,
+  "ditolak": {
+   "data-tidak-valid": 4,
+   "tanpa-pemicu": 19,
+   "usang-umur": 22,
+   "jauh-dari-entry": 20,
+   "melawan-btc": 32,
+   "usang-sl-tertembus": 4,
+   "usang-sudah-berjalan": 4,
+   "ruang-target-sempit": 4,
+   "likuiditas-rendah": 30,
+   "usang-tp-tercapai": 6,
+   "sl-lebar": 4
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": -0.93,
+   "ret7d": -2.05,
+   "px": 60013.02
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "live",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   }
+  },
+  "detail": []
  }
 ]
