@@ -353,5 +353,81 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2026-12-04",
+  "mesin": "3.0",
+  "dipindai": 55,
+  "kandidat": 3,
+  "dicatat": 3,
+  "live": 3,
+  "shadow": 0,
+  "ditolak": {
+   "data-tidak-valid": 5,
+   "usang-tp-tercapai": 16,
+   "jauh-dari-entry": 29,
+   "usang-umur": 7,
+   "usang-sl-tertembus": 4,
+   "usang-sudah-berjalan": 4,
+   "melawan-btc": 13,
+   "btc-momentum-lawan": 13,
+   "tanpa-pemicu": 11,
+   "likuiditas-rendah": 19,
+   "ruang-target-sempit": 4,
+   "sl-lebar": 4
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": -11.34,
+   "ret7d": -12.75,
+   "px": 52853.16
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "live",
+    "rataR": null,
+    "selesai": 1,
+    "jendela": 1,
+    "pemanasan": true
+   }
+  },
+  "detail": [
+   {
+    "s": "NVDAB",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 73,
+    "grade": "B",
+    "umur": 2,
+    "pemicu": "mon"
+   },
+   {
+    "s": "ENA",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 73,
+    "grade": "B",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "SUI",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 68,
+    "grade": "B",
+    "umur": 2,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]

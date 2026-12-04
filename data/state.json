@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T09:23:38.820Z",
+ "updated": "2026-12-04T02:02:25.672Z",
  "chain": {
   "ok": true,
-  "n": 3,
-  "head": "4b56fb64b37b5be24f94",
+  "n": 6,
+  "head": "339aa88a709aa51d3a49",
   "errors": []
  },
  "protokol": {
   "mulai": "2026-11-26T08:09:53.945Z",
   "engine": "915e23ff72ebfcb6"
  },
- "dihitung": 3,
+ "dihitung": 6,
  "tidakDihitung": 0,
  "arah": {
   "LONG": {
@@ -23,8 +23,8 @@
   "SHORT": {
    "status": "live",
    "rataR": null,
-   "selesai": 0,
-   "jendela": 0,
+   "selesai": 1,
+   "jendela": 1,
    "pemanasan": true
   }
  },
@@ -32,19 +32,19 @@
   "tr": -1,
   "td": -1,
   "tw": -1,
-  "ret3d": 0.54,
-  "ret7d": -0.23,
-  "px": 59696.32
+  "ret3d": -11.34,
+  "ret7d": -12.75,
+  "px": 52853.16
  },
  "putusan": {
   "status": "BELUM SAH",
   "alasan": [
-   "Kemajuan 0/150 trade terisi, 0/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti."
+   "Kemajuan 1/150 trade terisi, 1/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti."
   ],
   "prog": {
-   "terisi": 0,
+   "terisi": 1,
    "perlu": 150,
-   "minggu": 0,
+   "minggu": 1,
    "perluMinggu": 20
   }
  }

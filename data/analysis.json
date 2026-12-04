@@ -1,53 +1,53 @@
 {
- "dibuat": "2026-12-03T09:23:38.819Z",
+ "dibuat": "2026-12-04T02:02:25.670Z",
  "mesin": "915e23ff72ebfcb6",
- "totalBaris": 3,
- "menunggu": 3,
+ "totalBaris": 6,
+ "menunggu": 4,
  "putusan": {
   "status": "BELUM SAH",
   "alasan": [
-   "Kemajuan 0/150 trade terisi, 0/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti."
+   "Kemajuan 1/150 trade terisi, 1/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti."
   ],
   "prog": {
-   "terisi": 0,
+   "terisi": 1,
    "perlu": 150,
-   "minggu": 0,
+   "minggu": 1,
    "perluMinggu": 20
   }
  },
  "semua": {
-  "sinyal": 0,
-  "terisi": 0,
-  "tidakTerisi": 0,
-  "batal": 0,
-  "TP": 0,
+  "sinyal": 2,
+  "terisi": 1,
+  "tidakTerisi": 1,
+  "batal": 1,
+  "TP": 1,
   "SL": 0,
   "kedaluwarsa": 0,
-  "win": null,
-  "expectancy": null,
-  "perSinyal": null,
-  "PF": null,
-  "total": 0,
+  "win": 1,
+  "expectancy": 1.981,
+  "perSinyal": 0.99,
+  "PF": "inf",
+  "total": 1.981,
   "maxDD": 0,
-  "minggu": 0,
+  "minggu": 1,
   "ci95": null,
   "mingguCI": 0
  },
  "live": {
-  "sinyal": 0,
-  "terisi": 0,
-  "tidakTerisi": 0,
-  "batal": 0,
-  "TP": 0,
+  "sinyal": 2,
+  "terisi": 1,
+  "tidakTerisi": 1,
+  "batal": 1,
+  "TP": 1,
   "SL": 0,
   "kedaluwarsa": 0,
-  "win": null,
-  "expectancy": null,
-  "perSinyal": null,
-  "PF": null,
-  "total": 0,
+  "win": 1,
+  "expectancy": 1.981,
+  "perSinyal": 0.99,
+  "PF": "inf",
+  "total": 1.981,
   "maxDD": 0,
-  "minggu": 0,
+  "minggu": 1,
   "ci95": null,
   "mingguCI": 0
  },
@@ -107,20 +107,20 @@
    "mingguCI": 0
   },
   "SHORT/live": {
-   "sinyal": 0,
-   "terisi": 0,
-   "tidakTerisi": 0,
-   "batal": 0,
-   "TP": 0,
+   "sinyal": 2,
+   "terisi": 1,
+   "tidakTerisi": 1,
+   "batal": 1,
+   "TP": 1,
    "SL": 0,
    "kedaluwarsa": 0,
-   "win": null,
-   "expectancy": null,
-   "perSinyal": null,
-   "PF": null,
-   "total": 0,
+   "win": 1,
+   "expectancy": 1.981,
+   "perSinyal": 0.99,
+   "PF": "inf",
+   "total": 1.981,
    "maxDD": 0,
-   "minggu": 0,
+   "minggu": 1,
    "ci95": null,
    "mingguCI": 0
   },
@@ -143,15 +143,108 @@
    "mingguCI": 0
   }
  },
- "perPemicu": {},
- "perGrade": {},
- "perRezimBTC": {},
+ "perPemicu": {
+  "mon": {
+   "sinyal": 1,
+   "terisi": 0,
+   "tidakTerisi": 1,
+   "batal": 1,
+   "TP": 0,
+   "SL": 0,
+   "kedaluwarsa": 0,
+   "win": null,
+   "expectancy": null,
+   "perSinyal": 0,
+   "PF": null,
+   "total": 0,
+   "maxDD": 0,
+   "minggu": 0,
+   "ci95": null,
+   "mingguCI": 0
+  },
+  "wolf": {
+   "sinyal": 1,
+   "terisi": 1,
+   "tidakTerisi": 0,
+   "batal": 0,
+   "TP": 1,
+   "SL": 0,
+   "kedaluwarsa": 0,
+   "win": 1,
+   "expectancy": 1.981,
+   "perSinyal": 1.981,
+   "PF": "inf",
+   "total": 1.981,
+   "maxDD": 0,
+   "minggu": 1,
+   "ci95": null,
+   "mingguCI": 0
+  }
+ },
+ "perGrade": {
+  "A": {
+   "sinyal": 1,
+   "terisi": 0,
+   "tidakTerisi": 1,
+   "batal": 1,
+   "TP": 0,
+   "SL": 0,
+   "kedaluwarsa": 0,
+   "win": null,
+   "expectancy": null,
+   "perSinyal": 0,
+   "PF": null,
+   "total": 0,
+   "maxDD": 0,
+   "minggu": 0,
+   "ci95": null,
+   "mingguCI": 0
+  },
+  "B": {
+   "sinyal": 1,
+   "terisi": 1,
+   "tidakTerisi": 0,
+   "batal": 0,
+   "TP": 1,
+   "SL": 0,
+   "kedaluwarsa": 0,
+   "win": 1,
+   "expectancy": 1.981,
+   "perSinyal": 1.981,
+   "PF": "inf",
+   "total": 1.981,
+   "maxDD": 0,
+   "minggu": 1,
+   "ci95": null,
+   "mingguCI": 0
+  }
+ },
+ "perRezimBTC": {
+  "SHORT|BTC turun": {
+   "sinyal": 2,
+   "terisi": 1,
+   "tidakTerisi": 1,
+   "batal": 1,
+   "TP": 1,
+   "SL": 0,
+   "kedaluwarsa": 0,
+   "win": 1,
+   "expectancy": 1.981,
+   "perSinyal": 0.99,
+   "PF": "inf",
+   "total": 1.981,
+   "maxDD": 0,
+   "minggu": 1,
+   "ci95": null,
+   "mingguCI": 0
+  }
+ },
  "baseline": {
   "LONG": {
    "n": 0
   },
   "SHORT": {
-   "n": 0
+   "n": 1
   }
  },
  "saringanFitur": {
@@ -163,14 +256,22 @@
    "catatan": "butuh >= 60 trade TP/SL terisi (ada 0)"
   },
   "SHORT": {
-   "n": 0,
+   "n": 1,
    "uji": [],
    "lolos": [],
    "kandidat": [],
-   "catatan": "butuh >= 60 trade TP/SL terisi (ada 0)"
+   "catatan": "butuh >= 60 trade TP/SL terisi (ada 1)"
   }
  },
- "mingguan": [],
+ "mingguan": [
+  {
+   "minggu": "2026-11-23",
+   "arah": "SHORT",
+   "n": 1,
+   "E": 1.981,
+   "total": 1.981
+  }
+ ],
  "auditPemutus": {
   "catatan": "Shadow = sinyal yang dicatat tetapi tidak boleh dieksekusi karena arahnya diblokir pemutus. Bila shadow rugi, pemutus menyelamatkan modal; bila shadow untung, pemutus melewatkan peluang.",
   "LONG": {
@@ -213,20 +314,20 @@
   },
   "SHORT": {
    "live": {
-    "sinyal": 0,
-    "terisi": 0,
-    "tidakTerisi": 0,
-    "batal": 0,
-    "TP": 0,
+    "sinyal": 2,
+    "terisi": 1,
+    "tidakTerisi": 1,
+    "batal": 1,
+    "TP": 1,
     "SL": 0,
     "kedaluwarsa": 0,
-    "win": null,
-    "expectancy": null,
-    "perSinyal": null,
-    "PF": null,
-    "total": 0,
+    "win": 1,
+    "expectancy": 1.981,
+    "perSinyal": 0.99,
+    "PF": "inf",
+    "total": 1.981,
     "maxDD": 0,
-    "minggu": 0,
+    "minggu": 1,
     "ci95": null,
     "mingguCI": 0
    },
