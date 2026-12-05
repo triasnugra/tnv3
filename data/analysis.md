@@ -1,6 +1,6 @@
 # Laporan forward test mesin 915e23ff72ebfcb6
 
-Dibuat 2026-12-05T09:10:26.392Z. Baris 6, menunggu 1.
+Dibuat 2026-12-05T16:33:23.506Z. Baris 6, menunggu 0.
 
 ## Putusan: BELUM SAH
 - Kemajuan 2/150 trade terisi, 1/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti.
@@ -9,12 +9,12 @@ Dibuat 2026-12-05T09:10:26.392Z. Baris 6, menunggu 1.
 
 | Set | Selesai | Terisi | TP | SL | Kedaluwarsa | Win% | E bersih (R) | CI 95% | PF | MaxDD (R) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Semua | 5 | 2 | 2 | 0 | 0 | 100.0% | 1.98 | n/a | inf | 0.00 |
-| Live | 5 | 2 | 2 | 0 | 0 | 100.0% | 1.98 | n/a | inf | 0.00 |
+| Semua | 6 | 2 | 2 | 0 | 0 | 100.0% | 1.98 | n/a | inf | 0.00 |
+| Live | 6 | 2 | 2 | 0 | 0 | 100.0% | 1.98 | n/a | inf | 0.00 |
 | Shadow | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | 0.00 |
 | LONG/live | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | 0.00 |
 | LONG/shadow | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | 0.00 |
-| SHORT/live | 5 | 2 | 2 | 0 | 0 | 100.0% | 1.98 | n/a | inf | 0.00 |
+| SHORT/live | 6 | 2 | 2 | 0 | 0 | 100.0% | 1.98 | n/a | inf | 0.00 |
 | SHORT/shadow | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | 0.00 |
 
 ## Baseline (R bersih per sinyal)

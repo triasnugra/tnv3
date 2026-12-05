@@ -241,10 +241,13 @@
    "btcRet7d": -12.75,
    "dow": 5
   },
-  "hasil": "menunggu",
+  "hasil": "tidak terisi",
   "seq": 4,
   "prev": "4b56fb64b37b5be24f94",
-  "h": "42c0bc6b98343a31e585"
+  "h": "42c0bc6b98343a31e585",
+  "R": 0,
+  "tx": 1796475600000,
+  "batal": true
  },
  {
   "id": "2026-12-04|ENA",
