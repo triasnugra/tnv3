@@ -427,9 +427,12 @@
    "btcRet7d": -27.44,
    "dow": 0
   },
-  "hasil": "menunggu",
+  "hasil": "tidak terisi",
   "seq": 7,
   "prev": "339aa88a709aa51d3a49",
-  "h": "9bd5c317611ba733b4b9"
+  "h": "9bd5c317611ba733b4b9",
+  "R": 0,
+  "tx": 1796547420000,
+  "batal": true
  }
 ]
