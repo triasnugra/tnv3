@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T01:11:27.036Z",
+ "updated": "2026-12-06T08:56:27.870Z",
  "chain": {
   "ok": true,
-  "n": 6,
-  "head": "339aa88a709aa51d3a49",
+  "n": 7,
+  "head": "9bd5c317611ba733b4b9",
   "errors": []
  },
  "protokol": {
   "mulai": "2026-11-26T08:09:53.945Z",
   "engine": "915e23ff72ebfcb6"
  },
- "dihitung": 6,
+ "dihitung": 7,
  "tidakDihitung": 0,
  "arah": {
   "LONG": {
@@ -32,9 +32,9 @@
   "tr": -1,
   "td": -1,
   "tw": -1,
-  "ret3d": -23.78,
-  "ret7d": -24.07,
-  "px": 45500
+  "ret3d": -26.9,
+  "ret7d": -27.44,
+  "px": 43077.93
  },
  "putusan": {
   "status": "BELUM SAH",
