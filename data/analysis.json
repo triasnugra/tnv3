@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-07T09:54:24.357Z",
+ "dibuat": "2026-12-07T20:58:45.963Z",
  "mesin": "915e23ff72ebfcb6",
  "totalBaris": 7,
  "menunggu": 0,
@@ -262,18 +262,18 @@
    "n": 0
   },
   "SHORT": {
-   "n": 6,
-   "mesin": 0.66,
-   "market": 1.48,
-   "mirror": -0.52,
-   "mesinMinusMarket": -0.821,
+   "n": 7,
+   "mesin": 0.565,
+   "market": 1.552,
+   "mirror": -0.591,
+   "mesinMinusMarket": -0.986,
    "ciMarket": [
-    -1.231,
+    -1.381,
     0
    ],
-   "mesinMinusMirror": 1.179,
+   "mesinMinusMirror": 1.156,
    "ciMirror": [
-    0.269,
+    0.419,
     3
    ]
   }
