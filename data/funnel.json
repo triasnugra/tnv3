@@ -581,5 +581,51 @@
    }
   },
   "detail": []
+ },
+ {
+  "d": "2026-12-08",
+  "mesin": "3.0",
+  "dipindai": 55,
+  "kandidat": 0,
+  "dicatat": 0,
+  "live": 0,
+  "shadow": 0,
+  "ditolak": {
+   "data-tidak-valid": 5,
+   "tanpa-pemicu": 42,
+   "jauh-dari-entry": 10,
+   "melawan-btc": 7,
+   "likuiditas-rendah": 12,
+   "ruang-target-sempit": 2,
+   "sl-lebar": 2,
+   "usang-umur": 2,
+   "usang-tp-tercapai": 2,
+   "usang-sudah-berjalan": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": 4.24,
+   "ret7d": -20.44,
+   "px": 47427.88
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "live",
+    "rataR": null,
+    "selesai": 2,
+    "jendela": 2,
+    "pemanasan": true
+   }
+  },
+  "detail": []
  }
 ]
