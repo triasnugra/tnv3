@@ -1,8 +1,8 @@
 {
- "dibuat": "2026-12-11T00:35:59.606Z",
+ "dibuat": "2026-12-11T16:29:40.357Z",
  "mesin": "915e23ff72ebfcb6",
- "totalBaris": 7,
- "menunggu": 0,
+ "totalBaris": 10,
+ "menunggu": 3,
  "putusan": {
   "status": "BELUM SAH",
   "alasan": [

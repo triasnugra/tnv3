@@ -719,5 +719,77 @@
    }
   },
   "detail": []
+ },
+ {
+  "d": "2026-12-11",
+  "mesin": "3.0",
+  "dipindai": 54,
+  "kandidat": 4,
+  "dicatat": 3,
+  "live": 3,
+  "shadow": 0,
+  "ditolak": {
+   "data-tidak-valid": 6,
+   "jauh-dari-entry": 14,
+   "tanpa-pemicu": 23,
+   "sl-lebar": 4,
+   "ruang-target-sempit": 5,
+   "likuiditas-rendah": 21,
+   "melawan-btc": 2,
+   "batas-portofolio": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": -1.07,
+   "ret7d": -11.23,
+   "px": 46921.02
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "live",
+    "rataR": null,
+    "selesai": 2,
+    "jendela": 2,
+    "pemanasan": true
+   }
+  },
+  "detail": [
+   {
+    "s": "SPCXB",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 84,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "XRP",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 78,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "ETH",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 76,
+    "grade": "A",
+    "umur": 2,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
