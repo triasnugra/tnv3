@@ -791,5 +791,71 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2026-12-12",
+  "mesin": "3.0",
+  "dipindai": 54,
+  "kandidat": 3,
+  "dicatat": 2,
+  "live": 2,
+  "shadow": 0,
+  "ditolak": {
+   "data-tidak-valid": 6,
+   "jauh-dari-entry": 17,
+   "tanpa-pemicu": 16,
+   "melawan-btc": 7,
+   "sl-lebar": 5,
+   "likuiditas-rendah": 29,
+   "ruang-target-sempit": 5,
+   "usang-sl-tertembus": 2,
+   "usang-umur": 1,
+   "usang-tp-tercapai": 2,
+   "duplikat-aktif": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": -0.77,
+   "ret7d": 3.22,
+   "px": 46962.88
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "live",
+    "rataR": null,
+    "selesai": 3,
+    "jendela": 3,
+    "pemanasan": true
+   }
+  },
+  "detail": [
+   {
+    "s": "LTC",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 78,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "wolf"
+   },
+   {
+    "s": "BTC",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 61,
+    "grade": "B",
+    "umur": 2,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
