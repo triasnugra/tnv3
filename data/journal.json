@@ -505,10 +505,12 @@
    "btcRet7d": -11.23,
    "dow": 5
   },
-  "hasil": "menunggu",
+  "hasil": "SL",
   "seq": 8,
   "prev": "9bd5c317611ba733b4b9",
-  "h": "2e5ca2a1c9d17b23f965"
+  "h": "2e5ca2a1c9d17b23f965",
+  "R": -1,
+  "tx": 1797019200000
  },
  {
   "id": "2026-12-11|XRP",
