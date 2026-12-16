@@ -1000,5 +1000,62 @@
    }
   },
   "detail": []
+ },
+ {
+  "d": "2026-12-16",
+  "mesin": "3.0",
+  "dipindai": 57,
+  "kandidat": 1,
+  "dicatat": 1,
+  "live": 1,
+  "shadow": 0,
+  "ditolak": {
+   "data-tidak-valid": 3,
+   "tanpa-pemicu": 31,
+   "melawan-btc": 11,
+   "btc-momentum-lawan": 11,
+   "ruang-target-sempit": 5,
+   "usang-umur": 4,
+   "sl-lebar": 5,
+   "jauh-dari-entry": 9,
+   "likuiditas-rendah": 19,
+   "usang-tp-tercapai": 2,
+   "usang-sudah-berjalan": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": -6.97,
+   "ret7d": -6.38,
+   "px": 44306.36
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "live",
+    "rataR": null,
+    "selesai": 4,
+    "jendela": 4,
+    "pemanasan": true
+   }
+  },
+  "detail": [
+   {
+    "s": "TRX",
+    "arah": "SHORT",
+    "mode": "live",
+    "skor": 83,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
