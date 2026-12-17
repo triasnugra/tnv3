@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:34:43.966Z",
+ "updated": "2026-12-17T23:01:29.089Z",
  "chain": {
   "ok": true,
   "n": 14,
@@ -23,8 +23,8 @@
   "SHORT": {
    "status": "live",
    "rataR": null,
-   "selesai": 4,
-   "jendela": 4,
+   "selesai": 5,
+   "jendela": 5,
    "pemanasan": true
   }
  },
@@ -39,12 +39,12 @@
  "putusan": {
   "status": "BELUM SAH",
   "alasan": [
-   "Kemajuan 4/150 trade terisi, 2/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti."
+   "Kemajuan 5/150 trade terisi, 3/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti."
   ],
   "prog": {
-   "terisi": 4,
+   "terisi": 5,
    "perlu": 150,
-   "minggu": 2,
+   "minggu": 3,
    "perluMinggu": 20
   }
  }
