@@ -1,34 +1,34 @@
 {
- "dibuat": "2026-12-19T06:23:04.241Z",
+ "dibuat": "2026-12-19T13:31:50.290Z",
  "mesin": "915e23ff72ebfcb6",
  "totalBaris": 15,
- "menunggu": 3,
+ "menunggu": 2,
  "putusan": {
   "status": "BELUM SAH",
   "alasan": [
-   "Kemajuan 5/150 trade terisi, 3/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti."
+   "Kemajuan 6/150 trade terisi, 3/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti."
   ],
   "prog": {
-   "terisi": 5,
+   "terisi": 6,
    "perlu": 150,
    "minggu": 3,
    "perluMinggu": 20
   }
  },
  "semua": {
-  "sinyal": 12,
-  "terisi": 5,
+  "sinyal": 13,
+  "terisi": 6,
   "tidakTerisi": 7,
   "batal": 5,
   "TP": 2,
-  "SL": 3,
+  "SL": 4,
   "kedaluwarsa": 0,
-  "win": 0.4,
-  "expectancy": 0.179,
-  "perSinyal": 0.075,
-  "PF": 1.292,
-  "total": 0.895,
-  "maxDD": 3.064,
+  "win": 0.333,
+  "expectancy": -0.019,
+  "perSinyal": -0.009,
+  "PF": 0.972,
+  "total": -0.115,
+  "maxDD": 4.074,
   "minggu": 3,
   "ci95": [
    -1.025,
@@ -37,19 +37,19 @@
   "mingguCI": 3
  },
  "live": {
-  "sinyal": 12,
-  "terisi": 5,
+  "sinyal": 13,
+  "terisi": 6,
   "tidakTerisi": 7,
   "batal": 5,
   "TP": 2,
-  "SL": 3,
+  "SL": 4,
   "kedaluwarsa": 0,
-  "win": 0.4,
-  "expectancy": 0.179,
-  "perSinyal": 0.075,
-  "PF": 1.292,
-  "total": 0.895,
-  "maxDD": 3.064,
+  "win": 0.333,
+  "expectancy": -0.019,
+  "perSinyal": -0.009,
+  "PF": 0.972,
+  "total": -0.115,
+  "maxDD": 4.074,
   "minggu": 3,
   "ci95": [
    -1.025,
@@ -113,19 +113,19 @@
    "mingguCI": 0
   },
   "SHORT/live": {
-   "sinyal": 12,
-   "terisi": 5,
+   "sinyal": 13,
+   "terisi": 6,
    "tidakTerisi": 7,
    "batal": 5,
    "TP": 2,
-   "SL": 3,
+   "SL": 4,
    "kedaluwarsa": 0,
-   "win": 0.4,
-   "expectancy": 0.179,
-   "perSinyal": 0.075,
-   "PF": 1.292,
-   "total": 0.895,
-   "maxDD": 3.064,
+   "win": 0.333,
+   "expectancy": -0.019,
+   "perSinyal": -0.009,
+   "PF": 0.972,
+   "total": -0.115,
+   "maxDD": 4.074,
    "minggu": 3,
    "ci95": [
     -1.025,
@@ -153,6 +153,24 @@
   }
  },
  "perPemicu": {
+  "dd": {
+   "sinyal": 1,
+   "terisi": 1,
+   "tidakTerisi": 0,
+   "batal": 0,
+   "TP": 0,
+   "SL": 1,
+   "kedaluwarsa": 0,
+   "win": 0,
+   "expectancy": -1.01,
+   "perSinyal": -1.01,
+   "PF": 0,
+   "total": -1.01,
+   "maxDD": 1.01,
+   "minggu": 1,
+   "ci95": null,
+   "mingguCI": 0
+  },
   "fib": {
    "sinyal": 1,
    "terisi": 0,
@@ -228,19 +246,19 @@
    "mingguCI": 0
   },
   "B": {
-   "sinyal": 6,
-   "terisi": 3,
+   "sinyal": 7,
+   "terisi": 4,
    "tidakTerisi": 3,
    "batal": 3,
    "TP": 2,
-   "SL": 1,
+   "SL": 2,
    "kedaluwarsa": 0,
-   "win": 0.667,
-   "expectancy": 0.982,
-   "perSinyal": 0.491,
-   "PF": 3.906,
-   "total": 2.945,
-   "maxDD": 1.013,
+   "win": 0.5,
+   "expectancy": 0.484,
+   "perSinyal": 0.276,
+   "PF": 1.956,
+   "total": 1.935,
+   "maxDD": 2.023,
    "minggu": 2,
    "ci95": null,
    "mingguCI": 0
@@ -248,19 +266,19 @@
  },
  "perRezimBTC": {
   "SHORT|BTC turun": {
-   "sinyal": 12,
-   "terisi": 5,
+   "sinyal": 13,
+   "terisi": 6,
    "tidakTerisi": 7,
    "batal": 5,
    "TP": 2,
-   "SL": 3,
+   "SL": 4,
    "kedaluwarsa": 0,
-   "win": 0.4,
-   "expectancy": 0.179,
-   "perSinyal": 0.075,
-   "PF": 1.292,
-   "total": 0.895,
-   "maxDD": 3.064,
+   "win": 0.333,
+   "expectancy": -0.019,
+   "perSinyal": -0.009,
+   "PF": 0.972,
+   "total": -0.115,
+   "maxDD": 4.074,
    "minggu": 3,
    "ci95": [
     -1.025,
@@ -299,11 +317,11 @@
    "catatan": "butuh >= 60 trade TP/SL terisi (ada 0)"
   },
   "SHORT": {
-   "n": 5,
+   "n": 6,
    "uji": [],
    "lolos": [],
    "kandidat": [],
-   "catatan": "butuh >= 60 trade TP/SL terisi (ada 5)"
+   "catatan": "butuh >= 60 trade TP/SL terisi (ada 6)"
   }
  },
  "mingguan": [
@@ -324,9 +342,9 @@
   {
    "minggu": "2026-12-14",
    "arah": "SHORT",
-   "n": 1,
-   "E": -1.013,
-   "total": -1.013
+   "n": 2,
+   "E": -1.012,
+   "total": -2.023
   }
  ],
  "auditPemutus": {
@@ -371,19 +389,19 @@
   },
   "SHORT": {
    "live": {
-    "sinyal": 12,
-    "terisi": 5,
+    "sinyal": 13,
+    "terisi": 6,
     "tidakTerisi": 7,
     "batal": 5,
     "TP": 2,
-    "SL": 3,
+    "SL": 4,
     "kedaluwarsa": 0,
-    "win": 0.4,
-    "expectancy": 0.179,
-    "perSinyal": 0.075,
-    "PF": 1.292,
-    "total": 0.895,
-    "maxDD": 3.064,
+    "win": 0.333,
+    "expectancy": -0.019,
+    "perSinyal": -0.009,
+    "PF": 0.972,
+    "total": -0.115,
+    "maxDD": 4.074,
     "minggu": 3,
     "ci95": [
      -1.025,
