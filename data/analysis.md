@@ -1,6 +1,6 @@
 # Laporan forward test mesin 915e23ff72ebfcb6
 
-Dibuat 2026-12-19T17:50:43.197Z. Baris 15, menunggu 1.
+Dibuat 2026-12-19T22:29:48.333Z. Baris 15, menunggu 1.
 
 ## Putusan: BELUM SAH
 - Kemajuan 6/150 trade terisi, 3/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti.
@@ -22,7 +22,7 @@ Dibuat 2026-12-19T17:50:43.197Z. Baris 15, menunggu 1.
 | Arah | n | Mesin | MARKET | MIRROR | Mesin - MIRROR (CI) |
 | --- | --- | --- | --- | --- | --- |
 | LONG | 0 | n/a | n/a | n/a | n/a  |
-| SHORT | 12 | 0.16 | 0.71 | -0.31 | 0.47 (-0.492 s/d 3) |
+| SHORT | 14 | -0.01 | 0.46 | -0.20 | 0.19 (-0.78 s/d 1.827) |
 
 ## Saringan fitur (penemuan 60% awal, validasi 40% terbaru)
 
