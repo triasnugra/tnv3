@@ -1,20 +1,20 @@
 # Laporan forward test mesin 915e23ff72ebfcb6
 
-Dibuat 2026-12-23T07:19:20.536Z. Baris 17, menunggu 3.
+Dibuat 2026-12-23T15:08:52.581Z. Baris 17, menunggu 2.
 
 ## Putusan: BELUM SAH
-- Kemajuan 6/150 trade terisi, 3/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti.
+- Kemajuan 7/150 trade terisi, 3/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti.
 
 ## Ringkasan
 
 | Set | Selesai | Terisi | TP | SL | Kedaluwarsa | Win% | E bersih (R) | CI 95% | PF | MaxDD (R) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Semua | 14 | 6 | 2 | 4 | 0 | 33.3% | -0.02 | -1.025 s/d 1.979 | 0.97 | 4.07 |
-| Live | 14 | 6 | 2 | 4 | 0 | 33.3% | -0.02 | -1.025 s/d 1.979 | 0.97 | 4.07 |
+| Semua | 15 | 7 | 2 | 4 | 1 | 33.3% | -0.10 | -1.025 s/d 1.979 | 0.85 | 4.67 |
+| Live | 15 | 7 | 2 | 4 | 1 | 33.3% | -0.10 | -1.025 s/d 1.979 | 0.85 | 4.67 |
 | Shadow | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | 0.00 |
 | LONG/live | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | 0.00 |
 | LONG/shadow | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | 0.00 |
-| SHORT/live | 14 | 6 | 2 | 4 | 0 | 33.3% | -0.02 | -1.025 s/d 1.979 | 0.97 | 4.07 |
+| SHORT/live | 15 | 7 | 2 | 4 | 1 | 33.3% | -0.10 | -1.025 s/d 1.979 | 0.85 | 4.67 |
 | SHORT/shadow | 0 | 0 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | 0.00 |
 
 ## Baseline (R bersih per sinyal)
@@ -22,7 +22,7 @@ Dibuat 2026-12-23T07:19:20.536Z. Baris 17, menunggu 3.
 | Arah | n | Mesin | MARKET | MIRROR | Mesin - MIRROR (CI) |
 | --- | --- | --- | --- | --- | --- |
 | LONG | 0 | n/a | n/a | n/a | n/a  |
-| SHORT | 14 | -0.01 | 0.46 | -0.20 | 0.19 (-0.78 s/d 1.827) |
+| SHORT | 15 | -0.05 | 0.41 | -0.17 | 0.12 (-0.784 s/d 1.576) |
 
 ## Saringan fitur (penemuan 60% awal, validasi 40% terbaru)
 
@@ -35,4 +35,4 @@ Dibuat 2026-12-23T07:19:20.536Z. Baris 17, menunggu 3.
 | --- | --- | --- | --- | --- |
 | 2026-11-23 | SHORT | 2 | 1.98 | 3.96 |
 | 2026-12-07 | SHORT | 2 | -1.02 | -2.05 |
-| 2026-12-14 | SHORT | 2 | -1.01 | -2.02 |
+| 2026-12-14 | SHORT | 3 | -0.87 | -2.62 |
