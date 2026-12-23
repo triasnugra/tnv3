@@ -1,6 +1,6 @@
 # Laporan forward test mesin 915e23ff72ebfcb6
 
-Dibuat 2026-12-22T23:56:32.280Z. Baris 15, menunggu 1.
+Dibuat 2026-12-23T07:19:20.536Z. Baris 17, menunggu 3.
 
 ## Putusan: BELUM SAH
 - Kemajuan 6/150 trade terisi, 3/20 minggu. Angka sebelum syarat terpenuhi hanya kemajuan, bukan bukti.
