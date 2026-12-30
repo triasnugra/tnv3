@@ -1713,5 +1713,71 @@
    }
   },
   "detail": []
+ },
+ {
+  "d": "2026-12-30",
+  "mesin": "3.0",
+  "dipindai": 56,
+  "kandidat": 4,
+  "dicatat": 2,
+  "live": 0,
+  "shadow": 2,
+  "ditolak": {
+   "data-tidak-valid": 5,
+   "tanpa-pemicu": 27,
+   "usang-sl-tertembus": 2,
+   "melawan-btc": 5,
+   "sl-lebar": 3,
+   "likuiditas-rendah": 22,
+   "jauh-dari-entry": 11,
+   "usang-sudah-berjalan": 2,
+   "usang-umur": 1,
+   "ruang-target-sempit": 1,
+   "batas-portofolio": 1
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": -2.58,
+   "ret7d": 0.09,
+   "px": 48074.97
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "shadow",
+    "rataR": -0.047,
+    "selesai": 10,
+    "jendela": 10,
+    "pemanasan": false
+   }
+  },
+  "detail": [
+   {
+    "s": "ETH",
+    "arah": "SHORT",
+    "mode": "shadow",
+    "skor": 86,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "UNI",
+    "arah": "SHORT",
+    "mode": "shadow",
+    "skor": 80,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
