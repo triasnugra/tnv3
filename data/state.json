@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:31:33.340Z",
+ "updated": "2026-12-31T00:38:13.356Z",
  "chain": {
   "ok": true,
   "n": 21,
@@ -22,9 +22,9 @@
   },
   "SHORT": {
    "status": "shadow",
-   "rataR": -0.047,
-   "selesai": 10,
-   "jendela": 10,
+   "rataR": -0.136,
+   "selesai": 11,
+   "jendela": 11,
    "pemanasan": false
   }
  },

@@ -1322,9 +1322,11 @@
    "btcRet7d": 0.09,
    "dow": 3
   },
-  "hasil": "menunggu",
+  "hasil": "SL",
   "seq": 21,
   "prev": "f82a926784496bec4e15",
-  "h": "2a1d4be1c018762f32af"
+  "h": "2a1d4be1c018762f32af",
+  "R": -1,
+  "tx": 1798668000000
  }
 ]
