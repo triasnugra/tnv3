@@ -1220,10 +1220,24 @@
    "btcRet7d": 6.88,
    "dow": 4
   },
-  "hasil": "menunggu",
+  "hasil": "kedaluwarsa",
   "seq": 19,
   "prev": "156b595eed6438bc87f2",
-  "h": "cde97646b1adef1cf91d"
+  "h": "cde97646b1adef1cf91d",
+  "R": -0.467,
+  "tx": 1798702152759,
+  "bm": {
+   "e": 59.81,
+   "h": "kedaluwarsa",
+   "R": -0.379,
+   "tx": 1798702152759
+  },
+  "bi": {
+   "e": 59.81,
+   "h": "kedaluwarsa",
+   "R": 0.379,
+   "tx": 1798702152759
+  }
  },
  {
   "id": "2026-12-30|ETH",
