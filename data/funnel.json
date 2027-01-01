@@ -1826,5 +1826,71 @@
    }
   },
   "detail": []
+ },
+ {
+  "d": "2027-01-01",
+  "mesin": "3.0",
+  "dipindai": 55,
+  "kandidat": 6,
+  "dicatat": 2,
+  "live": 0,
+  "shadow": 2,
+  "ditolak": {
+   "data-tidak-valid": 5,
+   "tanpa-pemicu": 25,
+   "usang-umur": 3,
+   "usang-tp-tercapai": 7,
+   "usang-sl-tertembus": 1,
+   "usang-sudah-berjalan": 2,
+   "jauh-dari-entry": 16,
+   "melawan-btc": 5,
+   "likuiditas-rendah": 19,
+   "ruang-target-sempit": 1,
+   "klaster-pasar": 4
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": 0.73,
+   "ret7d": 0.35,
+   "px": 49382.95
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "shadow",
+    "rataR": -0.166,
+    "selesai": 12,
+    "jendela": 12,
+    "pemanasan": false
+   }
+  },
+  "detail": [
+   {
+    "s": "SOL",
+    "arah": "SHORT",
+    "mode": "shadow",
+    "skor": 85,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   },
+   {
+    "s": "BNB",
+    "arah": "SHORT",
+    "mode": "shadow",
+    "skor": 83,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
