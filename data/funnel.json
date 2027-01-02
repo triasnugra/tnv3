@@ -1892,5 +1892,63 @@
     "pemicu": "mon"
    }
   ]
+ },
+ {
+  "d": "2027-01-02",
+  "mesin": "3.0",
+  "dipindai": 57,
+  "kandidat": 3,
+  "dicatat": 1,
+  "live": 0,
+  "shadow": 1,
+  "ditolak": {
+   "data-tidak-valid": 3,
+   "jauh-dari-entry": 28,
+   "tanpa-pemicu": 18,
+   "usang-umur": 5,
+   "usang-tp-tercapai": 9,
+   "usang-sl-tertembus": 1,
+   "usang-sudah-berjalan": 3,
+   "melawan-btc": 7,
+   "sl-lebar": 2,
+   "ruang-target-sempit": 4,
+   "likuiditas-rendah": 31,
+   "duplikat-aktif": 2
+  },
+  "btc": {
+   "tr": -1,
+   "td": -1,
+   "tw": -1,
+   "ret3d": -1.44,
+   "ret7d": -5.06,
+   "px": 47381.01
+  },
+  "arah": {
+   "LONG": {
+    "status": "shadow",
+    "rataR": null,
+    "selesai": 0,
+    "jendela": 0,
+    "pemanasan": true
+   },
+   "SHORT": {
+    "status": "shadow",
+    "rataR": -0.166,
+    "selesai": 12,
+    "jendela": 12,
+    "pemanasan": false
+   }
+  },
+  "detail": [
+   {
+    "s": "ENA",
+    "arah": "SHORT",
+    "mode": "shadow",
+    "skor": 80,
+    "grade": "A",
+    "umur": 1,
+    "pemicu": "mon"
+   }
+  ]
  }
 ]
